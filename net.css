@@ -1,0 +1,56 @@
+nav{
+    background-color: lightskyblue;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    padding: 0.2px;
+
+}
+
+.logo{
+    color:white;
+    font: size 15px;
+    font-weight:bold;
+    font-style: italic;
+    display: flex;
+    align-items: center;
+
+    
+
+}
+
+.searchbar input{
+
+    width: 700px;
+    border:none;
+    border-radius: 15px;
+    padding-left: 12px;
+
+        
+}
+
+.login button{
+    height: 25px;
+    background: white;
+    color:blue;
+    border:none;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+:active button{
+    background:yellow;
+    
+}
+
+.cart,.seller,.Menu{
+    font:bold;
+     cursor: pointer;
+}
+
+.search input:focus{
+    outline:none;
+}
